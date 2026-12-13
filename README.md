@@ -19,6 +19,10 @@ Folders keep the same names as in the first site (`audio-6`, `audio-de`, `audio-
 | `audio-6/074.webm` | 播客 — the 2022 Shanghai lockdown |
 | `audio-de/v19.webm` | Hören · Podcasts — bus accident on the A24 |
 | `audio-de/v20.webm` | Hören · Podcasts — Grundgesetz Article 37 |
+| `audio-de/v21.webm` | Hören · Podcasts — explosion at the Prva Iskra plant in Serbia (Thema des Tages) |
+| `audio-de/v22.webm` | Hören · Podcasts — the secret slaughterhouse of the Serbian mafia (Simplicissimus) |
+| `audio-de/v23.webm` | Hören · Podcasts — the mysterious murder in Room 1046 (Simplicissimus) |
+| `audio-de/v24.webm` | Hören · Podcasts — Austrian Eurofighter pilot Patrick Wöss (Thema des Tages) |
 | `audio-ru/serbiya-37.mp3` | Аудирование, lesson 37 — explosions in Serbia |
 | `audio-ru/levye-pravye-38.mp3` | Аудирование, lesson 38 — left and right (Politfak) |
 
