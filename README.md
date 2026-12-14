@@ -17,16 +17,19 @@ Folders keep the same names as in the first site (`audio-6`, `audio-de`, `audio-
 | `audio-6/071.webm` | 播客 — big city or quiet village? |
 | `audio-6/072.webm`, `073.webm` | 播客 — 观落阴 and 冥婚 (Taiwanese storytelling) |
 | `audio-6/074.webm` | 播客 — the 2022 Shanghai lockdown |
+| `audio-6/075.webm` | 播客 — 为什么越睡越累 (why you are still tired after a weekend in bed) |
+| `audio-6/076.webm` | 播客 — 为什么越沉默，运气越好 (why keeping plans secret brings good luck) |
 | `audio-de/v19.webm` | Hören · Podcasts — bus accident on the A24 |
 | `audio-de/v20.webm` | Hören · Podcasts — Grundgesetz Article 37 |
 | `audio-de/v21.webm` | Hören · Podcasts — explosion at the Prva Iskra plant in Serbia (Thema des Tages) |
 | `audio-de/v22.webm` | Hören · Podcasts — the secret slaughterhouse of the Serbian mafia (Simplicissimus) |
 | `audio-de/v23.webm` | Hören · Podcasts — the mysterious murder in Room 1046 (Simplicissimus) |
 | `audio-de/v24.webm` | Hören · Podcasts — Austrian Eurofighter pilot Patrick Wöss (Thema des Tages) |
+| `audio-de/v25.webm` | Hören · Podcasts — why so many people are leaving Bulgaria (YouTube explainer) |
 | `audio-ru/serbiya-37.mp3` | Аудирование, lesson 37 — explosions in Serbia |
 | `audio-ru/levye-pravye-38.mp3` | Аудирование, lesson 38 — left and right (Politfak) |
 
-About 49 MB so far.
+About 60 MB so far.
 
 ## Adding a recording
 
