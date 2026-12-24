@@ -28,6 +28,9 @@ Folders keep the same names as in the first site (`audio-6`, `audio-de`, `audio-
 | `audio-de/v25.webm` | Hören · Podcasts — why so many people are leaving Bulgaria (YouTube explainer) |
 | `audio-ru/serbiya-37.mp3` | Аудирование, lesson 37 — explosions in Serbia |
 | `audio-ru/levye-pravye-38.mp3` | Аудирование, lesson 38 — left and right (Politfak) |
+| `audio-de/v26.webm` | Hören · Podcasts — a month of only good news (YouTube self-experiment) |
+| `audio-ru/kommersant-40.mp3` | Аудирование, lesson 40 — how Kommersant was killed (Novaya Gazeta Europe) |
+| `audio-ru/erzhenkov-bezdna-2-41.mp3` | Аудирование, lesson 41 — Sergei Erzhenkov interview in Kasimov, part 2 |
 
 About 60 MB so far.
 
