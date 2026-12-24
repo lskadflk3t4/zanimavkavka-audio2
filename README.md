@@ -32,8 +32,9 @@ Folders keep the same names as in the first site (`audio-6`, `audio-de`, `audio-
 | `audio-ru/kommersant-40.mp3` | Аудирование, lesson 40 — how Kommersant was killed (Novaya Gazeta Europe) |
 | `audio-ru/erzhenkov-bezdna-2-41.mp3` | Аудирование, lesson 41 — Sergei Erzhenkov interview in Kasimov, part 2 |
 | `audio-6/078.webm` … `081.webm` | 播客 · HSK 样卷 — the listening tests of the official HSK sample papers, levels 1, 2, 3 and 4 |
+| `audio-6/082.webm` … `084.webm` | 播客 · HSK 样卷 — the listening tests of the sample papers for levels 5, 6 and 7–9 |
 
-About 160 MB so far.
+About 185 MB so far.
 
 ## Adding a recording
 
